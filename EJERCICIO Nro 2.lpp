@@ -1,0 +1,10 @@
+real base,altura,area
+inicio
+     escriba "ingrese la base del triangulo: "
+     lea base
+     escriba "ingrese la altura del triangulo: "
+     lea altura
+     
+     area <- (base * altura ) /2
+     escriba "el area del triangulo es: ", area
+fin

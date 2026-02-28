@@ -1,0 +1,16 @@
+entero base,altura,area,perimetro
+
+inicio
+     escriba "ingrese la base del rectangulo: "
+     lea base
+     
+     escriba "ingrese la altura del rectangulo: "
+     lea altura
+     
+     area <- base * altura
+     perimetro <- 2 * (base + altura)
+     
+     escriba "el area del rectangulo es: ", area
+     Llamar nueva_linea
+     escriba "el perimetro del rectangulo es: ", perimetro
+fin
